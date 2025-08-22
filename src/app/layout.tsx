@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'SimpleCalc',
+  title: 'calc',
   description: 'A simple calculator with AI-powered math facts.',
 };
 
